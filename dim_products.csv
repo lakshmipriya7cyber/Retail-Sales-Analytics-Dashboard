@@ -1,0 +1,35 @@
+product_id,category,sub_category,product_name,unit_price,unit_cost
+TEC-PH-001,Technology,Phones,NovaPhone 14 Pro,799.0,520.0
+TEC-PH-002,Technology,Phones,PulseAir 5G Smartphone,549.0,360.0
+TEC-PH-003,Technology,Phones,AeroCall Wireless Headset,129.0,72.0
+TEC-CO-001,Technology,Computers,ZenBook Pro 15 Laptop,1249.0,860.0
+TEC-CO-002,Technology,Computers,"Optima 27"" 4K Monitor",429.0,275.0
+TEC-CO-003,Technology,Computers,SwiftDock USB-C Hub,79.0,38.0
+TEC-AC-001,Technology,Accessories,MechKey Tactile Keyboard,119.0,62.0
+TEC-AC-002,Technology,Accessories,GlidePro Ergonomic Mouse,69.0,32.0
+TEC-AC-003,Technology,Accessories,VaultDrive 2TB External SSD,189.0,110.0
+TEC-MA-001,Technology,Machines,LaserJet Pro M404 Printer,349.0,235.0
+TEC-MA-002,Technology,Machines,ClearScan Document Scanner,279.0,180.0
+TEC-MA-003,Technology,Machines,PowerGuard UPS 1500VA,199.0,130.0
+FUR-CH-001,Furniture,Chairs,ErgoMesh Executive Chair,389.0,265.0
+FUR-CH-002,Furniture,Chairs,StudioTask Swivel Chair,229.0,155.0
+FUR-CH-003,Furniture,Chairs,GuestLine Conference Chair,169.0,118.0
+FUR-TA-001,Furniture,Tables,"Apex Standing Desk 60""",549.0,395.0
+FUR-TA-002,Furniture,Tables,Nordic Oak Worktable,429.0,315.0
+FUR-TA-003,Furniture,Tables,Compact Folding Desk,149.0,105.0
+FUR-BO-001,Furniture,Bookcases,Modular 5-Tier Bookcase,259.0,185.0
+FUR-BO-002,Furniture,Bookcases,SteelFrame Storage Rack,189.0,132.0
+FUR-FU-001,Furniture,Furnishings,Halo LED Desk Lamp,59.0,32.0
+FUR-FU-002,Furniture,Furnishings,Acoustic Felt Desk Divider,89.0,52.0
+OFF-PA-001,Office Supplies,Paper,BrightCopy A4 Ream (5-Pack),34.0,17.0
+OFF-PA-002,Office Supplies,Paper,Premium Presentation Paper,48.0,24.0
+OFF-BI-001,Office Supplies,Binders,Heavy-Duty 3-Ring Binder (6pk),42.0,19.0
+OFF-BI-002,Office Supplies,Binders,Archival Presentation Folders,29.0,13.0
+OFF-ST-001,Office Supplies,Storage,Stackable File Crate (4-Pack),54.0,29.0
+OFF-ST-002,Office Supplies,Storage,Locking Desk Drawer Organizer,68.0,37.0
+OFF-AR-001,Office Supplies,Art,FineLine Marker Set (24ct),26.0,11.0
+OFF-AR-002,Office Supplies,Art,Magnetic Glass Whiteboard,115.0,65.0
+OFF-AP-001,Office Supplies,Appliances,CrossCut 12-Sheet Shredder,139.0,84.0
+OFF-AP-002,Office Supplies,Appliances,BrewMaster Office Coffee Maker,169.0,102.0
+OFF-SU-001,Office Supplies,Supplies,EcoPack Shipping Labels (1000ct),28.0,12.0
+OFF-SU-002,Office Supplies,Supplies,Precision Desk Stapler Kit,24.0,10.0
